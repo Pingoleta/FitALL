@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitAll - Progress</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #4CAF50;
+            padding: 30px;
+            color: white;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #c8e6c9;
+        }
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1, h2 {
+            color: #2E7D32;
+        }
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #2E7D32;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+        footer {
+            background-color: #2E7D32;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        footer a{
+            text-decoration: none;
+            color: white;
+            :hover{text-decoration: none;
+            color: white;
+            text-shadow: #f4f4f4;
+            font-family: bold;
+            font-size: 100px;}
+        }
+        footer a :hover{
+            text-decoration: none;
+            color: white;
+            text-shadow: #f4f4f4;
+            font-family: bold;
+            font-size: 40px;
+        }
+        /*banner*/
+        .banner {
+            background-attachment: fixed;
+            background-image: url(/media/men-women-warm-up-before-after-exercising.jpg);
+            background-size: cover;
+            background-position: 20% 20%;
+            width: 100%;
+            height: 500px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+            border-radius: 10px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+        }
+        /* BMI Calculator Styles */
+        .index {
+            max-width: 500px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .index h2 {
+            text-align: center;
+            color: #2E7D32;
+        }
+        .index-input {
+            margin-bottom: 15px;
+        }
+        .index-input label {
+            display: block;
+            margin-bottom: 5px;
+            color: #2E7D32;
+            font-weight: bold;
+        }
+        .index-input input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #4CAF50;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .index-input input:focus {
+            outline: none;
+            border-color: #2E7D32;
+        }
+        .calculate-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .calculate-btn:hover {
+            background-color: #45a049;
+        }
+        .bmi-result {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            display: none;
+        }
+        .bmi-result.show {
+            display: block;
+        }
+        .bmi-normal {
+            background-color: #c8e6c9;
+            color: #2E7D32;
+        }
+        .bmi-overweight {
+            background-color: #ffe0b2;
+            color: #e65100;
+        }
+        .bmi-underweight {
+            background-color: #b3e5fc;
+            color: #01579b;
+        }
+        .bmi-obese {
+            background-color: #ffccbc;
+            color: #bf360c;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="Main.html">Home</a></li>
+                <li><a href="Progress.html">Progress</a></li>
+                <li><a href="Recipes.html">Recipes</a></li>
+                <li><a href="Tips.html">Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main> 
+        <h1>Welcome to your FitAll</h1>
+        <p>Here you can see your progress, test your body mass index.</p>
+        <div class="banner"></div>
+
+        <div class="index">
+            <h2>Body Mass Index Calculator</h2>
+            <div class="index-input">
+                <label for="weight">Weight (kg):</label>
+                <input type="number" id="weight" placeholder="Enter your weight in kilograms" step="0.1">
+            </div>
+            <div class="index-input">
+                <label for="height">Height (cm):</label>
+                <input type="number" id="height" placeholder="Enter your height in centimeters" step="0.1">
+            </div>
+            <button class="calculate-btn" onclick="calculateBMI()">Calculate BMI</button>
+            <div id="bmiResult" class="bmi-result"></div>
+        </div>
+    </main>    
+
+
+    <footer>
+        <p><a href="https://fabianportfolio-dev-6eac1.netlify.app/">FABIAN & </a> <a href="https://didierporta.netlify.app/">JODEV 2026&COPY;</a> </p>
+    </footer>
+
+    <script>
+        function calculateBMI() {
+            // Get input values
+            const weight = parseFloat(document.getElementById('weight').value);
+            const height = parseFloat(document.getElementById('height').value);
+            const resultDiv = document.getElementById('bmiResult');
+
+            // Validate inputs
+            if (!weight || !height || weight <= 0 || height <= 0) {
+                resultDiv.classList.add('show');
+                resultDiv.innerHTML = 'Please enter valid weight and height values.';
+                resultDiv.className = 'bmi-result show';
+                return;
+            }
+
+            // Convert height from cm to meters
+            const heightInMeters = height / 100;
+
+            // Calculate BMI
+            const bmi = (weight / (heightInMeters * heightInMeters)).toFixed(1);
+
+            // Display result based on BMI value
+            let message = '';
+            let className = 'bmi-result show ';
+
+            if (bmi < 18.5) {
+                message = `Your BMI is ${bmi} (Underweight)<br><br>⚠️ You are underweight. Consider consulting with a healthcare provider about healthy weight gain strategies. Make sure to maintain a balanced diet with adequate calories and nutrients.`;
+                className += 'bmi-underweight';
+            } else if (bmi >= 18.5 && bmi < 25) {
+                message = `Your BMI is ${bmi} (Normal Weight)<br><br>🎉 Congratulations! You have a healthy weight. Keep up your fitness routine and maintain a balanced lifestyle!`;
+                className += 'bmi-normal';
+            } else if (bmi >= 25 && bmi < 30) {
+                message = `Your BMI is ${bmi} (Overweight)<br><br>⚠️ You are overweight. Consider increasing physical activity and adopting a healthier diet. Try to include more exercise and reduce caloric intake gradually.`;
+                className += 'bmi-overweight';
+            } else {
+                message = `Your BMI is ${bmi} (Obese)<br><br>⚠️ Your BMI indicates obesity. We recommend consulting with a healthcare professional for personalized guidance. Consider combining exercise with a nutritionist-approved diet plan.`;
+                className += 'bmi-obese';
+            }
+
+            // Display result
+            resultDiv.innerHTML = message;
+            resultDiv.className = className;
+        }
+
+        // Allow Enter key to calculate
+        document.getElementById('weight').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') calculateBMI();
+        });
+        document.getElementById('height').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') calculateBMI();
+        });
+    </script>
+</body>
+</html>

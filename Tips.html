@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitAll - Tips</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #4CAF50;
+            padding: 30px;
+            color: white;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #c8e6c9;
+        }
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1, h2 {
+            color: #2E7D32;
+        }
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #2E7D32;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+        footer {
+            background-color: #2E7D32;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        /* Blog Post Styles */
+        .blog-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        .blog-post {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .blog-post:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .blog-header {
+            background-color: #2E7D32;
+            color: white;
+            padding: 15px 20px;
+        }
+        .blog-header h3 {
+            margin: 0;
+            font-size: 22px;
+        }
+        .blog-date {
+            font-size: 12px;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+        .blog-content {
+            padding: 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        .blog-content p {
+            margin: 10px 0;
+        }
+        .blog-tips {
+            background-color: #f0f0f0;
+            padding: 15px;
+            border-left: 4px solid #4CAF50;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .blog-tips strong {
+            color: #2E7D32;
+        }
+        .blog-category {
+            display: inline-block;
+            background-color: #c8e6c9;
+            color: #2E7D32;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+                footer a{
+            text-decoration: none;
+            color: white;
+            :hover{text-decoration: none;
+            color: white;
+            text-shadow: #f4f4f4;
+            font-family: bold;
+            font-size: 100px;}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="Main.html">Home</a></li>
+                <li><a href="Progress.html">Progress</a></li>
+                <li><a href="Recipes.html">Recipes</a></li>
+                <li><a href="Tips.html">Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>     
+        <h1>Fitness & Health Tips</h1>
+        <p>Get expert recommendations about health and exercising to achieve your fitness goals!</p>
+        <div class="banner"></div>
+
+        <div class="blog-container">
+            <!-- Blog Post 1 -->
+            <div class="blog-post">
+                <div class="blog-header">
+                    <span class="blog-category">Exercise</span>
+                    <h3>The Importance of Strength Training</h3>
+                    <div class="blog-date">March 17, 2026</div>
+                </div>
+                <div class="blog-content">
+                    <p>Strength training is essential for building muscle mass, increasing metabolism, and improving bone density. It doesn't just build muscles—it strengthens your entire body and improves your quality of life.</p>
+                    <div class="blog-tips">
+                        <strong>💪 Quick Tips:</strong>
+                        <ul>
+                            <li>Start with 3 days a week for 30-45 minutes</li>
+                            <li>Focus on compound movements (squats, deadlifts, bench press)</li>
+                            <li>Rest 48 hours between training the same muscle groups</li>
+                            <li>Progressive overload is key to results</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Post 2 -->
+            <div class="blog-post">
+                <div class="blog-header">
+                    <span class="blog-category">Nutrition</span>
+                    <h3>Hydration: Your Secret Weapon</h3>
+                    <div class="blog-date">March 16, 2026</div>
+                </div>
+                <div class="blog-content">
+                    <p>Water is fundamental to every function in your body. From regulating temperature to transporting nutrients, staying hydrated is crucial for fitness success and overall health.</p>
+                    <div class="blog-tips">
+                        <strong>💧 Quick Tips:</strong>
+                        <ul>
+                            <li>Drink at least 8 glasses of water daily</li>
+                            <li>Drink water before, during, and after exercise</li>
+                            <li>Monitor your urine color (pale yellow is ideal)</li>
+                            <li>Add electrolytes for intense workouts</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Post 3 -->
+            <div class="blog-post">
+                <div class="blog-header">
+                    <span class="blog-category">Recovery</span>
+                    <h3>Sleep: The Ultimate Recovery Tool</h3>
+                    <div class="blog-date">March 15, 2026</div>
+                </div>
+                <div class="blog-content">
+                    <p>Quality sleep is when your body repairs itself. During sleep, your muscles recover, hormones regulate, and your mind rejuvenates. Poor sleep sabotages even the best training programs.</p>
+                    <div class="blog-tips">
+                        <strong>😴 Quick Tips:</strong>
+                        <ul>
+                            <li>Get 7-9 hours of sleep per night</li>
+                            <li>Maintain a consistent sleep schedule</li>
+                            <li>Avoid screens 1 hour before bed</li>
+                            <li>Keep your bedroom cool and dark</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Post 4 -->
+            <div class="blog-post">
+                <div class="blog-header">
+                    <span class="blog-category">Cardio</span>
+                    <h3>Cardiovascular Exercise: Your Heart's Best Friend</h3>
+                    <div class="blog-date">March 14, 2026</div>
+                </div>
+                <div class="blog-content">
+                    <p>Cardiovascular exercise strengthens your heart, improves lung capacity, and burns calories. Regular cardio reduces the risk of heart disease, stroke, and diabetes.</p>
+                    <div class="blog-tips">
+                        <strong>❤️ Quick Tips:</strong>
+                        <ul>
+                            <li>Aim for 150 minutes of moderate cardio per week</li>
+                            <li>Mix steady-state and interval training</li>
+                            <li>Choose activities you enjoy (running, cycling, swimming)</li>
+                            <li>Start slow and increase intensity gradually</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Post 5 -->
+            <div class="blog-post">
+                <div class="blog-header">
+                    <span class="blog-category">Lifestyle</span>
+                    <h3>Stress Management for Better Fitness Results</h3>
+                    <div class="blog-date">March 13, 2026</div>
+                </div>
+                <div class="blog-content">
+                    <p>Chronic stress sabotages your fitness goals by increasing cortisol levels, promoting weight gain, and interfering with recovery. Managing stress is just as important as exercise and diet.</p>
+                    <div class="blog-tips">
+                        <strong>🧘 Quick Tips:</strong>
+                        <ul>
+                            <li>Practice meditation or yoga</li>
+                            <li>Take time for activities you enjoy</li>
+                            <li>Maintain social connections</li>
+                            <li>Set realistic fitness goals</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Post 6 -->
+            <div class="blog-post">
+                <div class="blog-header">
+                    <span class="blog-category">Motivation</span>
+                    <h3>How to Stay Consistent with Your Fitness Goals</h3>
+                    <div class="blog-date">March 12, 2026</div>
+                </div>
+                <div class="blog-content">
+                    <p>Consistency is the key to success in fitness. Small, daily habits compound over time to create remarkable results. Focus on the journey, not just the destination.</p>
+                    <div class="blog-tips">
+                        <strong>🎯 Quick Tips:</strong>
+                        <ul>
+                            <li>Set SMART goals (Specific, Measurable, Achievable)</li>
+                            <li>Create a routine and stick to it</li>
+                            <li>Track your progress</li>
+                            <li>Find an accountability partner or group</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+        <footer>
+        <p><a href="https://fabianportfolio-dev-6eac1.netlify.app/">FABIAN & </a> <a href="https://didierporta.netlify.app/">JODEV 2026&COPY;</a> </p>
+    </footer>
+</body>
+</html>

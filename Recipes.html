@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitAll - Recipes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #4CAF50;
+            padding: 30px;
+            color: white;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #c8e6c9;
+        }
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1, h2 {
+            color: #2E7D32;
+        }
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #2E7D32;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+        footer {
+            background-color: #2E7D32;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        /* Banner Styles */
+        .banner {
+            background-attachment: fixed;
+            background-image: linear-gradient(rgba(241, 240, 240, 0.5), rgba(6, 6, 6, 0.5)), url(/media/appetizing-vegetable-salad-with-eggs-avocado-wooden-background.jpg);
+            background-size: cover;
+            background-position: center;
+            width: 100%;
+            height: 400px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+        }
+        /* Recipe Cards Styles */
+        .recipes-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        .recipe-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .recipe-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .recipe-header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .recipe-header h3 {
+            margin: 0;
+            font-size: 20px;
+        }
+        .recipe-content {
+            padding: 20px;
+        }
+        .recipe-content h4 {
+            color: #2E7D32;
+            margin-top: 0;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 10px;
+        }
+        .recipe-content ul {
+            margin: 10px 0;
+            padding-left: 20px;
+            color: #333;
+        }
+        .recipe-content li {
+            margin: 5px 0;
+        }
+        .recipe-time {
+            background-color: #f0f0f0;
+            padding: 10px;
+            text-align: center;
+            color: #2E7D32;
+            font-weight: bold;
+            border-top: 1px solid #ddd;
+        }
+                footer a{
+            text-decoration: none;
+            color: white;
+            :hover{text-decoration: none;
+            color: white;
+            text-shadow: #f4f4f4;
+            font-family: bold;
+            font-size: 100px;}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="Main.html">Home</a></li>
+                <li><a href="Progress.html">Progress</a></li>
+                <li><a href="Recipes.html">Recipes</a></li>
+                <li><a href="Tips.html">Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Recipes</h1>
+        <p>Find healthy recipes here.</p>
+        <div class="banner"></div>
+
+        <div class="recipes-container">
+            <!-- Recipe Card 1 -->
+            <div class="recipe-card">
+                <div class="recipe-header">
+                    <h3>Grilled Chicken Breast</h3>
+                </div>
+                <div class="recipe-content">
+                    <h4>Ingredients:</h4>
+                    <ul>
+                        <li>Chicken breast (200g)</li>
+                        <li>Lemon juice</li>
+                        <li>Olive oil</li>
+                        <li>Salt & pepper</li>
+                        <li>Garlic</li>
+                    </ul>
+                    <h4>Instructions:</h4>
+                    <ul>
+                        <li>Marinate chicken with lemon, olive oil, and garlic</li>
+                        <li>Grill for 6-7 minutes per side</li>
+                        <li>Season with salt and pepper</li>
+                        <li>Serve with vegetables</li>
+                    </ul>
+                </div>
+                <div class="recipe-time">⏱️ 25 minutes | 250 calories</div>
+            </div>
+
+            <!-- Recipe Card 2 -->
+            <div class="recipe-card">
+                <div class="recipe-header">
+                    <h3>Quinoa Buddha Bowl</h3>
+                </div>
+                <div class="recipe-content">
+                    <h4>Ingredients:</h4>
+                    <ul>
+                        <li>Cooked quinoa (150g)</li>
+                        <li>Roasted vegetables (broccoli, carrots)</li>
+                        <li>Chickpeas</li>
+                        <li>Greek yogurt</li>
+                        <li>Tahini dressing</li>
+                    </ul>
+                    <h4>Instructions:</h4>
+                    <ul>
+                        <li>Cook quinoa according to package</li>
+                        <li>Roast vegetables at 400°F for 20 minutes</li>
+                        <li>Arrange all components in a bowl</li>
+                        <li>Drizzle with tahini dressing</li>
+                    </ul>
+                </div>
+                <div class="recipe-time">⏱️ 35 minutes | 380 calories</div>
+            </div>
+
+            <!-- Recipe Card 3 -->
+            <div class="recipe-card">
+                <div class="recipe-header">
+                    <h3>Green Smoothie</h3>
+                </div>
+                <div class="recipe-content">
+                    <h4>Ingredients:</h4>
+                    <ul>
+                        <li>Spinach (2 cups)</li>
+                        <li>Banana</li>
+                        <li>Greek yogurt (1/2 cup)</li>
+                        <li>Almond milk (1 cup)</li>
+                        <li>Chia seeds</li>
+                    </ul>
+                    <h4>Instructions:</h4>
+                    <ul>
+                        <li>Add spinach to blender</li>
+                        <li>Add banana and yogurt</li>
+                        <li>Pour almond milk</li>
+                        <li>Blend until smooth, top with chia seeds</li>
+                    </ul>
+                </div>
+                <div class="recipe-time">⏱️ 5 minutes | 180 calories</div>
+            </div>
+
+            <!-- Recipe Card 4 -->
+            <div class="recipe-card">
+                <div class="recipe-header">
+                    <h3>Baked Salmon with Veggies</h3>
+                </div>
+                <div class="recipe-content">
+                    <h4>Ingredients:</h4>
+                    <ul>
+                        <li>Salmon fillet (180g)</li>
+                        <li>Zucchini</li>
+                        <li>Bell peppers</li>
+                        <li>Olive oil</li>
+                        <li>Herbs (dill, parsley)</li>
+                    </ul>
+                    <h4>Instructions:</h4>
+                    <ul>
+                        <li>Preheat oven to 400°F</li>
+                        <li>Place salmon on parchment paper</li>
+                        <li>Add vegetables around salmon</li>
+                        <li>Bake for 20 minutes</li>
+                    </ul>
+                </div>
+                <div class="recipe-time">⏱️ 30 minutes | 320 calories</div>
+            </div>
+
+            <!-- Recipe Card 5 -->
+            <div class="recipe-card">
+                <div class="recipe-header">
+                    <h3>Chickpea Salad</h3>
+                </div>
+                <div class="recipe-content">
+                    <h4>Ingredients:</h4>
+                    <ul>
+                        <li>Chickpeas (1 can)</li>
+                        <li>Cherry tomatoes</li>
+                        <li>Cucumber</li>
+                        <li>Red onion</li>
+                        <li>Lemon dressing</li>
+                    </ul>
+                    <h4>Instructions:</h4>
+                    <ul>
+                        <li>Drain and rinse chickpeas</li>
+                        <li>Chop vegetables</li>
+                        <li>Mix all ingredients</li>
+                        <li>Dress with lemon juice and olive oil</li>
+                    </ul>
+                </div>
+                <div class="recipe-time">⏱️ 15 minutes | 220 calories</div>
+            </div>
+
+            <!-- Recipe Card 6 -->
+            <div class="recipe-card">
+                <div class="recipe-header">
+                    <h3>Protein Pancakes</h3>
+                </div>
+                <div class="recipe-content">
+                    <h4>Ingredients:</h4>
+                    <ul>
+                        <li>Egg whites (3)</li>
+                        <li>Oats (1/2 cup)</li>
+                        <li>Banana (1)</li>
+                        <li>Greek yogurt (1/4 cup)</li>
+                        <li>Vanilla extract</li>
+                    </ul>
+                    <h4>Instructions:</h4>
+                    <ul>
+                        <li>Blend all ingredients until smooth</li>
+                        <li>Cook on non-stick pan over medium heat</li>
+                        <li>Cook 2-3 minutes per side</li>
+                        <li>Serve with berries</li>
+                    </ul>
+                </div>
+                <div class="recipe-time">⏱️ 15 minutes | 200 calories</div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p><a href="https://fabianportfolio-dev-6eac1.netlify.app/">FABIAN & </a> <a href="https://didierporta.netlify.app/">JODEV 2026&COPY;</a> </p>
+    </footer>
+</body>
+</html>
